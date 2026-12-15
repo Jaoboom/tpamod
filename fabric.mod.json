@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tpamod",
+  "version": "${version}",
+  "name": "TPA",
+  "description": "Teleport requests: /tpa <player>, then the target clicks Accept or Deny.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["th.tpa.TpaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
